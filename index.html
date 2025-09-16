@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaboom.js Racing Jump Game</title>
+  <style>
+    html, body { height: 100%; margin: 0; background: #111; color: #eee; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    #game { display: block; margin: 0 auto; width: 100%; max-width: 900px; }
+    .info { text-align:center; margin: 8px 0 16px; color: #ccc; }
+    .info kbd { background:#222; padding:2px 6px; border-radius:4px; border:1px solid #333; }
+  </style>
+  <!-- Kaboom.js CDN (pinned) -->
+  <script defer src="https://unpkg.com/kaboom@3000.1.17/dist/kaboom.js"></script>
+  <script defer src="./game.js"></script>
+  <meta name="color-scheme" content="dark light" />
+  <meta name="description" content="Racing car game with jumping and obstacles using Kaboom.js" />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <div class="info">Press <kbd>Space</kbd> to jump • Avoid obstacles • Beat AI cars</div>
+  <canvas id="game"></canvas>
+</body>
+</html>
+
+
